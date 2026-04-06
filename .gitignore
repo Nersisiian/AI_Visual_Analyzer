@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints
+
+# Environment
+venv/
+.env
+*.env
+
+# Models (не заливать большие модели на GitHub)
+models/*.pt
+models/*.onnx
+
+# Docker
+docker/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Videos и GIFs 
+assets/demo_videos/*.mp4
+assets/demo_gif/*.gif

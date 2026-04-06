@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  ai-analyzer:
+    build: .
+    container_name: ai_visual_analyzer
+    volumes:
+      - ./models:/app/models
+      - ./assets:/app/assets
+    devices:
+      - "/dev/video0:/dev/video0"
+    network_mode: "host"
